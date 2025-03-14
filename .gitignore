@@ -1,3 +1,4 @@
 /vendor/
-.env
 /venv/
+config.bat
+node_modules
